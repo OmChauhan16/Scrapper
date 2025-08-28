@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Scrape-to-RAG",
+  "version": "0.1.0",
+  "action": {
+    "default_title": "Scrape-to-RAG",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["activeTab", "storage", "scripting"],
+  "host_permissions": ["<all_urls>"]
+}
